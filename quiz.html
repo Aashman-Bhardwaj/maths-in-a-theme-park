@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f78">
+  <meta name="description" content="Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
+  <title>Maths Quiz | MathsPark – Grade VII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> GROUP 1 · GRADE VII <span class="dot">•</span> A FUN JOURNEY THROUGH RIDES, SHAPES & NUMBERS <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="maths-lab.html">Maths Lab</a>
+      <a href="park-map.html">Park Map</a>
+      <a href="visitor-data.html">Visitor Data</a>
+      <a href="budget.html">Budget</a>
+      <a href="team.html">Our Team</a>
+      <a href="quiz.html" class="active">Quiz</a>
+      <a class="nav-cta" href="quiz.html">Play & Learn <span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro"><div class="page-intro-inner"><span class="section-kicker">READY FOR A CHALLENGE?</span><h1>Take the Maths Park Quiz!</h1><p>Test what you have learned. Answer all five questions and see your score.</p><span class="page-number">08 / 08</span></div></section><section class="quiz-section section" id="quiz">
+      <div class="quiz-decoration">?</div>
+      <div class="section-heading"><div><span class="section-kicker">READY FOR A CHALLENGE?</span><h2>Take the <em>Maths Park Quiz!</em></h2></div><p>Test what you have learned. Answer all five questions and see your score.</p></div>
+      <div class="quiz-box">
+        <div class="quiz-progress"><span id="quizProgress">QUESTION 1 OF 5</span><div><i id="progressFill"></i></div></div>
+        <div id="quizContent"><div class="quiz-question">A rectangular garden is 12 m long and 8 m wide. What is its area?</div><div class="quiz-options"><button data-answer="0">20 m²</button><button data-answer="1">96 m²</button><button data-answer="2">40 m²</button><button data-answer="3">120 m²</button></div></div>
+        <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
+        <div class="quiz-controls"><span id="quizScore">SCORE: 0</span><button id="nextQuestion" class="btn btn-yellow" disabled>Next question →</button></div>
+      </div>
+    </section><section class="page-next"><span>THANK YOU FOR EXPLORING WITH US!</span><a class="btn btn-yellow" href="index.html">Back to Home ↑</a></section>
+  </main>
+  <footer><a class="footer-brand" href="index.html">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>

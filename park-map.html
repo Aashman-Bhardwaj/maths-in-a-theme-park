@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f78">
+  <meta name="description" content="Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
+  <title>Park Map | MathsPark – Grade VII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> GROUP 1 · GRADE VII <span class="dot">•</span> A FUN JOURNEY THROUGH RIDES, SHAPES & NUMBERS <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="maths-lab.html">Maths Lab</a>
+      <a href="park-map.html" class="active">Park Map</a>
+      <a href="visitor-data.html">Visitor Data</a>
+      <a href="budget.html">Budget</a>
+      <a href="team.html">Our Team</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="nav-cta" href="quiz.html">Play & Learn <span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro"><div class="page-intro-inner"><span class="section-kicker">YOUR ADVENTURE GUIDE</span><h1>Explore our park map</h1><p>Our imaginary park is 120 m long and 80 m wide. Tap a location on the map to explore it.</p><span class="page-number">04 / 08</span></div></section><section class="map-section section" id="map">
+      <div class="section-heading"><div><span class="section-kicker">YOUR ADVENTURE GUIDE</span><h2>Explore our <em>park map</em></h2></div><p>Our imaginary park is 120 m long and 80 m wide. Tap a location on the map to explore it.</p></div>
+      <div class="map-layout">
+        <div class="park-map">
+          <div class="map-top-label">NORTH GARDEN <span>✦ ✦ ✦</span></div>
+          <button class="map-zone zone-ferris" data-zone="ferris"><span class="zone-art">🎡</span><b>FERRIS WHEEL</b><small>Radius: 15 m</small></button>
+          <button class="map-zone zone-coaster" data-zone="coaster"><span class="zone-art">🎢</span><b>ROLLER COASTER</b><small>60 m × 20 m</small></button>
+          <button class="map-zone zone-water" data-zone="water"><span class="zone-art">🛶</span><b>WATER RIDE</b><small>40 m × 10 m</small></button>
+          <button class="map-zone zone-garden" data-zone="garden"><span class="zone-art">🌼</span><b>GARDEN</b><small>12 m × 8 m</small></button>
+          <button class="map-zone zone-fountain" data-zone="fountain"><span class="zone-art">⛲</span><b>FOUNTAIN</b><small>Radius: 10 m</small></button>
+          <button class="map-zone zone-carousel" data-zone="carousel"><span class="zone-art">🎠</span><b>MERRY-GO-ROUND</b><small>Radius: 6 m</small></button>
+          <button class="map-zone zone-food" data-zone="food"><span class="zone-art">🍿</span><b>FOOD STALL</b><small>8 m × 4 m</small></button>
+          <div class="map-path path-horizontal"></div><div class="map-path path-vertical"></div>
+          <div class="map-entrance">✦ THEME PARK ENTRANCE ✦</div>
+          <div class="map-dimension dimension-top">120 metres</div><div class="map-dimension dimension-side">80 metres</div>
+          <div class="map-compass">N<br>↑</div>
+        </div>
+        <aside class="map-info"><span class="info-tag">PARK EXPLORER</span><div class="info-emoji" id="mapEmoji">🎡</div><h3 id="mapTitle">Ferris Wheel</h3><p id="mapDescription">A giant circle that helps us understand radius, diameter and circumference.</p><div class="info-metric"><small>MATHEMATICAL FACT</small><b id="mapMetric">Radius = 15 m</b></div><div class="info-metric"><small>CONCEPT</small><b id="mapConcept">Circle & π</b></div><p class="map-hint">↖ Select another attraction on the map to discover more.</p></aside>
+      </div>
+      <div class="map-footnote"><span>📐 Park dimensions: 120 m × 80 m</span><span>📏 Total park area: 9,600 m²</span><span>🗺️ Illustrative site plan – not to scale</span></div>
+    </section><section class="page-next"><span>LET'S LOOK AT THE VISITOR SURVEY</span><a class="btn btn-yellow" href="visitor-data.html">View Visitor Data →</a></section>
+  </main>
+  <footer><a class="footer-brand" href="index.html">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>

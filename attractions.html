@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f78">
+  <meta name="description" content="Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
+  <title>Attractions | MathsPark – Grade VII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> GROUP 1 · GRADE VII <span class="dot">•</span> A FUN JOURNEY THROUGH RIDES, SHAPES & NUMBERS <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="attractions.html" class="active">Attractions</a>
+      <a href="maths-lab.html">Maths Lab</a>
+      <a href="park-map.html">Park Map</a>
+      <a href="visitor-data.html">Visitor Data</a>
+      <a href="budget.html">Budget</a>
+      <a href="team.html">Our Team</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="nav-cta" href="quiz.html">Play & Learn <span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro"><div class="page-intro-inner"><span class="section-kicker">THE FUN STARTS HERE</span><h1>Pick your adventure!</h1><p>Every attraction is designed around a mathematical idea. Choose a ride to reveal the maths behind the magic.</p><span class="page-number">02 / 08</span></div></section><section class="section attractions-section" id="attractions">
+      <div class="section-heading"><div><span class="section-kicker">THE FUN STARTS HERE</span><h2>Pick your <em>adventure!</em></h2></div><p>Every attraction is designed around a mathematical idea. Choose a ride to reveal the maths behind the magic.</p></div>
+      <div class="attraction-grid">
+        <article class="ride-card ride-pink" data-ride="ferris"><div class="ride-top"><span class="ride-number">01 / GEOMETRY</span><span class="ride-emoji">🎡</span></div><div class="ride-illustration ferris-mini">◎</div><h3>Number World</h3><p>Take a spin through circles, radius, diameter and angles.</p><div class="ride-bottom"><span>Circle · 360°</span><button class="ride-open" data-open="ferris" aria-label="Explore Number World">↗</button></div></article>
+        <article class="ride-card ride-blue" data-ride="coaster"><div class="ride-top"><span class="ride-number">02 / SHAPES</span><span class="ride-emoji">🎢</span></div><div class="ride-illustration coaster-mini">〰</div><h3>Geometry Park</h3><p>Follow exciting curves and discover shapes and angles.</p><div class="ride-bottom"><span>Shapes · Angles</span><button class="ride-open" data-open="coaster" aria-label="Explore Geometry Park">↗</button></div></article>
+        <article class="ride-card ride-green" data-ride="garden"><div class="ride-top"><span class="ride-number">03 / MEASUREMENT</span><span class="ride-emoji">🌳</span></div><div class="ride-illustration garden-mini">▦</div><h3>Measurement Garden</h3><p>Calculate the area and perimeter of our beautiful garden.</p><div class="ride-bottom"><span>96 m² · 40 m</span><button class="ride-open" data-open="garden" aria-label="Explore Measurement Garden">↗</button></div></article>
+        <article class="ride-card ride-orange" data-ride="water"><div class="ride-top"><span class="ride-number">04 / SPEED</span><span class="ride-emoji">🌊</span></div><div class="ride-illustration water-mini">〰</div><h3>Water Rush</h3><p>Discover how distance and time help us calculate speed.</p><div class="ride-bottom"><span>6 metres / second</span><button class="ride-open" data-open="water" aria-label="Explore Water Rush">↗</button></div></article>
+        <article class="ride-card ride-purple" data-ride="maze"><div class="ride-top"><span class="ride-number">05 / LOGIC</span><span class="ride-emoji">🧩</span></div><div class="ride-illustration maze-mini">⌗</div><h3>Maths Maze</h3><p>Challenge your brain with patterns, puzzles and logical thinking.</p><div class="ride-bottom"><span>Think · Solve</span><button class="ride-open" data-open="maze" aria-label="Explore Maths Maze">↗</button></div></article>
+        <article class="ride-card ride-yellow" data-ride="data"><div class="ride-top"><span class="ride-number">06 / DATA</span><span class="ride-emoji">📊</span></div><div class="ride-illustration data-mini"><span></span><span></span><span></span><span></span></div><h3>Data Discovery</h3><p>Find out which rides visitors love most using a bar graph.</p><div class="ride-bottom"><span>100 visitors surveyed</span><button class="ride-open" data-open="data" aria-label="Explore Data Discovery">↗</button></div></article>
+      </div>
+    </section><section class="page-next"><span>READY FOR THE NEXT ADVENTURE?</span><a class="btn btn-yellow" href="maths-lab.html">Enter the Maths Lab →</a></section>
+  </main>
+  <footer><a class="footer-brand" href="index.html">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
+  <div class="modal" id="rideModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-emoji" id="modalEmoji">🎡</div><span class="section-kicker" id="modalKicker">MATHS DISCOVERY</span><h2 id="modalTitle">Number World</h2><p id="modalText"></p><div class="modal-formula" id="modalFormula"></div><button class="btn btn-yellow" data-close>Got it! ✦</button></div></div>
+  <script src="script.js"></script>
+</body>
+</html>

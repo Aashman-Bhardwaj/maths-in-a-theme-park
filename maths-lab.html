@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#102f78">
+  <meta name="description" content="Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
+  <title>Maths Lab | MathsPark – Grade VII</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✦</span> GROUP 1 · GRADE VII <span class="dot">•</span> A FUN JOURNEY THROUGH RIDES, SHAPES & NUMBERS <span class="sparkle">✦</span></div>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav id="navMenu">
+      <a href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="maths-lab.html" class="active">Maths Lab</a>
+      <a href="park-map.html">Park Map</a>
+      <a href="visitor-data.html">Visitor Data</a>
+      <a href="budget.html">Budget</a>
+      <a href="team.html">Our Team</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="nav-cta" href="quiz.html">Play & Learn <span>→</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-intro"><div class="page-intro-inner"><span class="section-kicker">THE SECRET FORMULA</span><h1>Enter the Maths Lab</h1><p>Try the calculations yourself. Change the numbers and watch maths come alive!</p><span class="page-number">03 / 08</span></div></section><section class="maths-lab" id="maths">
+      <div class="lab-decoration">π</div>
+      <div class="section-heading light-heading"><div><span class="section-kicker">THE SECRET FORMULA</span><h2>Enter the <em>Maths Lab</em></h2></div><p>Try the calculations yourself. Change the numbers and watch maths come alive!</p></div>
+      <div class="lab-grid">
+        <div class="lab-card">
+          <div class="lab-card-title"><span class="lab-icon">🎟️</span><div><h3>Ticket Discount Calculator</h3><small>Fractions · Decimals · Percentages</small></div></div>
+          <label for="ticketPrice">Ticket price (₹)</label><input id="ticketPrice" type="number" min="0" value="500">
+          <label for="discount">Discount (%) <strong id="discountValue">10%</strong></label><input id="discount" type="range" min="0" max="90" value="10">
+          <div class="ticket-result"><div><small>YOU SAVE</small><b id="saving">₹50</b></div><div><small>FINAL PRICE</small><b id="finalPrice">₹450</b></div></div>
+          <p class="formula-note">Discount = Price × Discount % ÷ 100</p>
+        </div>
+        <div class="lab-card">
+          <div class="lab-card-title"><span class="lab-icon">🏎️</span><div><h3>Ride Speed Calculator</h3><small>Time · Distance · Speed</small></div></div>
+          <label for="distance">Distance travelled (metres)</label><input id="distance" type="number" min="0" value="120">
+          <label for="time">Time taken (seconds)</label><input id="time" type="number" min="0.1" step="0.1" value="20">
+          <div class="speed-result"><small>AVERAGE SPEED</small><b id="speedResult">6 <span>m/s</span></b></div>
+          <p class="formula-note">Speed = Distance ÷ Time</p>
+        </div>
+        <div class="lab-card">
+          <div class="lab-card-title"><span class="lab-icon">🌱</span><div><h3>Garden Area Explorer</h3><small>Area · Perimeter</small></div></div>
+          <div class="two-inputs"><div><label for="gardenLength">Length (m)</label><input id="gardenLength" type="number" min="0" value="12"></div><div><label for="gardenWidth">Width (m)</label><input id="gardenWidth" type="number" min="0" value="8"></div></div>
+          <div class="garden-results"><div><small>AREA</small><b id="gardenArea">96 m²</b></div><div><small>PERIMETER</small><b id="gardenPerimeter">40 m</b></div></div>
+          <p class="formula-note">Area = l × b &nbsp; | &nbsp; Perimeter = 2 × (l + b)</p>
+        </div>
+        <div class="lab-card circle-card">
+          <div class="lab-card-title"><span class="lab-icon">🎡</span><div><h3>Ferris Wheel Geometry</h3><small>Radius · Diameter · Circumference</small></div></div>
+          <label for="radius">Wheel radius (metres) <strong id="radiusValue">15 m</strong></label><input id="radius" type="range" min="1" max="30" value="15">
+          <div class="circle-visual"><div class="circle-drawing"><span></span></div><div class="circle-stats"><div><small>DIAMETER</small><b id="diameter">30 m</b></div><div><small>CIRCUMFERENCE</small><b id="circumference">94.2 m</b></div><div><small>AREA</small><b id="circleArea">706.5 m²</b></div></div></div>
+          <p class="formula-note">Use π ≈ 3.14 &nbsp; | &nbsp; Area = πr²</p>
+        </div>
+      </div>
+    </section><section class="page-next"><span>WANT TO SEE WHERE IT ALL FITS?</span><a class="btn btn-yellow" href="park-map.html">Explore the Park Map →</a></section>
+  </main>
+  <footer><a class="footer-brand" href="index.html">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
+  
+  <script src="script.js"></script>
+</body>
+</html>

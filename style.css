@@ -10,3 +10,24 @@
 @media(max-width:900px){.site-header nav{gap:14px}.hero{grid-template-columns:1fr 1fr;padding-left:5vw;padding-right:5vw}.hero-art{transform:scale(.85);transform-origin:center}.section{padding:75px 5vw}.maths-lab,.team-section,.data-section{padding-left:5vw;padding-right:5vw}.map-layout{grid-template-columns:1.4fr .8fr}.team-grid{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:700px){.announcement{font-size:8px;letter-spacing:1px}.site-header{height:65px;padding:0 20px}.menu-toggle{display:block}.site-header nav{display:none;position:absolute;top:65px;left:0;right:0;background:white;padding:18px 22px 24px;box-shadow:0 12px 20px #102e7215;flex-direction:column;align-items:stretch;gap:0}.site-header nav.open{display:flex}.site-header nav a{padding:12px 5px}.site-header nav .nav-cta{text-align:center;margin-top:8px}.hero{display:block;padding:65px 25px 70px;min-height:850px}.hero h1{font-size:64px}.hero-copy>p{font-size:13px}.hero-art{height:390px;transform:scale(.9);transform-origin:top center;margin-top:15px}.hero-bottom{left:25px;right:25px}.section-heading{display:block;margin-bottom:28px}.section-heading>p{margin-top:13px}.attraction-grid{grid-template-columns:repeat(2,1fr);gap:12px}.ride-card{padding:16px;min-height:265px}.ride-card h3{font-size:19px}.ride-card p{font-size:11px}.maths-lab{padding:70px 22px}.lab-grid{grid-template-columns:1fr}.map-layout{grid-template-columns:1fr}.park-map{min-height:430px}.map-info{min-height:310px}.map-footnote{flex-direction:column;gap:7px}.data-section{padding:70px 22px}.data-board{grid-template-columns:1fr;padding:15px}.chart-panel{padding:5px}.bar-chart{height:230px}.budget-layout{grid-template-columns:1fr;padding:13px}.budget-total{min-height:220px}.budget-list{padding:8px}.budget-line{grid-template-columns:1.2fr .8fr 40px;gap:8px;font-size:10px}.team-section{padding:70px 22px}.team-grid{grid-template-columns:repeat(2,1fr)}.team-card:last-child{grid-column:1/-1;max-width:50%;justify-self:center;width:100%}.quiz-section{padding:70px 22px}.quiz-box{padding:20px}.quiz-question{font-size:21px}.quiz-options{grid-template-columns:1fr}.quiz-progress{font-size:9px}.final-cta{padding:70px 22px}.cta-wheel{right:-15px;font-size:80px}}
 @media(max-width:390px){.hero h1{font-size:55px}.hero-art{transform:scale(.78);margin-left:-20px;margin-right:-20px}.attraction-grid{grid-template-columns:1fr}.ride-card{min-height:235px}.ride-illustration{height:60px}.team-card h3{font-size:14px}.budget-line{font-size:9px}}
+
+
+/* Multi-page navigation and page introductions */
+.site-header nav a.active:not(.nav-cta){color:#e49b17;position:relative}
+.site-header nav a.active:not(.nav-cta):after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:3px;border-radius:5px;background:#ffd34c}
+.page-intro{background:radial-gradient(ellipse at 80% 15%,#2758a4 0,#153d85 42%,#102d70 80%);color:#fff;padding:62px max(7vw,28px);position:relative;overflow:hidden}
+.page-intro:after{content:"π  ×  r²     360°     12 × 8";position:absolute;right:4%;bottom:-20px;font-family:'Baloo 2';font-size:54px;font-weight:800;color:#ffffff0b;white-space:nowrap}
+.page-intro-inner{max-width:1200px;margin:auto;position:relative;z-index:1}
+.page-intro h1{font-family:'Baloo 2';font-size:clamp(42px,5vw,65px);line-height:1;margin:12px 0;color:#fff;letter-spacing:-1px}
+.page-intro p{max-width:600px;color:#d6e2ff;font-size:14px;line-height:1.7;margin:0}
+.page-number{position:absolute;right:0;bottom:4px;color:#ffffff75;font-size:11px;font-weight:1000;letter-spacing:2px}
+.home-welcome{padding-top:70px;padding-bottom:80px}
+.home-link-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.home-link-card{background:#fff;border:1px solid #e9edf4;border-radius:17px;padding:20px;display:flex;flex-direction:column;gap:7px;box-shadow:0 8px 22px #17336e08;transition:.2s}
+.home-link-card:hover{transform:translateY(-5px);border-color:#f2c65c;box-shadow:0 14px 28px #17336e14}
+.home-link-card span{font-size:28px}.home-link-card b{font-family:'Baloo 2';font-size:18px;color:#17336e}.home-link-card small{font-size:10px;color:#8290aa;font-weight:800}
+.page-next{padding:28px max(7vw,28px);background:#fff4dc;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.page-next>span{font-size:10px;font-weight:1000;letter-spacing:1.5px;color:#9a741f}
+@media(max-width:900px){.home-link-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:700px){.page-intro{padding:48px 24px}.page-number{right:0;bottom:-20px}.home-link-grid{grid-template-columns:1fr 1fr}.page-next{padding:25px 22px;align-items:flex-start;flex-direction:column}.site-header nav a.active:not(.nav-cta):after{display:none}}
+@media(max-width:390px){.home-link-grid{grid-template-columns:1fr}}

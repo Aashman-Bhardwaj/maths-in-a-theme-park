@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#102f78">
-  <meta name="description" content="Explore Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
-  <title>Maths in a Theme Park | Explore • Calculate • Enjoy</title>
+  <meta name="description" content="Maths in a Theme Park — an interactive Grade VII project about geometry, measurement, percentages, speed, ratio and data handling.">
+  <title>Home | MathsPark – Grade VII</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
@@ -14,14 +14,20 @@
 <body>
   <div class="announcement"><span class="sparkle">✦</span> GROUP 1 · GRADE VII <span class="dot">•</span> A FUN JOURNEY THROUGH RIDES, SHAPES & NUMBERS <span class="sparkle">✦</span></div>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
+    <a class="brand" href="index.html" aria-label="Maths in a Theme Park home"><span class="brand-icon">🎡</span><span>MATHS<span class="brand-yellow">PARK</span><small>Explore · Calculate · Enjoy</small></span></a>
     <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
     <nav id="navMenu">
-      <a href="#attractions">Attractions</a><a href="#maths">Maths Lab</a><a href="#map">Park Map</a><a href="#data">Visitor Data</a><a href="#team">Our Team</a>
-      <a class="nav-cta" href="#quiz">Play & Learn <span>→</span></a>
+      <a href="index.html" class="active">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="maths-lab.html">Maths Lab</a>
+      <a href="park-map.html">Park Map</a>
+      <a href="visitor-data.html">Visitor Data</a>
+      <a href="budget.html">Budget</a>
+      <a href="team.html">Our Team</a>
+      <a href="quiz.html">Quiz</a>
+      <a class="nav-cta" href="quiz.html">Play & Learn <span>→</span></a>
     </nav>
   </header>
-
   <main>
     <section class="hero" id="home">
       <div class="hero-stars">✦　✧　　 ✦　　✧　✦</div>
@@ -41,139 +47,18 @@
         <div class="floating-star">✦</div><div class="floating-equation">π × r²</div>
       </div>
       <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><div class="scroll-line"></div><span>01 / 06</span></div>
-    </section>
-
-    <section class="ticker" aria-label="Maths topics"><div>GEOMETRY <b>✦</b> AREA & PERIMETER <b>✦</b> PERCENTAGES <b>✦</b> SPEED & DISTANCE <b>✦</b> RATIO <b>✦</b> DATA HANDLING <b>✦</b> GEOMETRY <b>✦</b> AREA & PERIMETER <b>✦</b></div></section>
-
-    <section class="section attractions-section" id="attractions">
-      <div class="section-heading"><div><span class="section-kicker">THE FUN STARTS HERE</span><h2>Pick your <em>adventure!</em></h2></div><p>Every attraction is designed around a mathematical idea. Choose a ride to reveal the maths behind the magic.</p></div>
-      <div class="attraction-grid">
-        <article class="ride-card ride-pink" data-ride="ferris"><div class="ride-top"><span class="ride-number">01 / GEOMETRY</span><span class="ride-emoji">🎡</span></div><div class="ride-illustration ferris-mini">◎</div><h3>Number World</h3><p>Take a spin through circles, radius, diameter and angles.</p><div class="ride-bottom"><span>Circle · 360°</span><button class="ride-open" data-open="ferris" aria-label="Explore Number World">↗</button></div></article>
-        <article class="ride-card ride-blue" data-ride="coaster"><div class="ride-top"><span class="ride-number">02 / SHAPES</span><span class="ride-emoji">🎢</span></div><div class="ride-illustration coaster-mini">〰</div><h3>Geometry Park</h3><p>Follow exciting curves and discover shapes and angles.</p><div class="ride-bottom"><span>Shapes · Angles</span><button class="ride-open" data-open="coaster" aria-label="Explore Geometry Park">↗</button></div></article>
-        <article class="ride-card ride-green" data-ride="garden"><div class="ride-top"><span class="ride-number">03 / MEASUREMENT</span><span class="ride-emoji">🌳</span></div><div class="ride-illustration garden-mini">▦</div><h3>Measurement Garden</h3><p>Calculate the area and perimeter of our beautiful garden.</p><div class="ride-bottom"><span>96 m² · 40 m</span><button class="ride-open" data-open="garden" aria-label="Explore Measurement Garden">↗</button></div></article>
-        <article class="ride-card ride-orange" data-ride="water"><div class="ride-top"><span class="ride-number">04 / SPEED</span><span class="ride-emoji">🌊</span></div><div class="ride-illustration water-mini">〰</div><h3>Water Rush</h3><p>Discover how distance and time help us calculate speed.</p><div class="ride-bottom"><span>6 metres / second</span><button class="ride-open" data-open="water" aria-label="Explore Water Rush">↗</button></div></article>
-        <article class="ride-card ride-purple" data-ride="maze"><div class="ride-top"><span class="ride-number">05 / LOGIC</span><span class="ride-emoji">🧩</span></div><div class="ride-illustration maze-mini">⌗</div><h3>Maths Maze</h3><p>Challenge your brain with patterns, puzzles and logical thinking.</p><div class="ride-bottom"><span>Think · Solve</span><button class="ride-open" data-open="maze" aria-label="Explore Maths Maze">↗</button></div></article>
-        <article class="ride-card ride-yellow" data-ride="data"><div class="ride-top"><span class="ride-number">06 / DATA</span><span class="ride-emoji">📊</span></div><div class="ride-illustration data-mini"><span></span><span></span><span></span><span></span></div><h3>Data Discovery</h3><p>Find out which rides visitors love most using a bar graph.</p><div class="ride-bottom"><span>100 visitors surveyed</span><button class="ride-open" data-open="data" aria-label="Explore Data Discovery">↗</button></div></article>
-      </div>
-    </section>
-
-    <section class="maths-lab" id="maths">
-      <div class="lab-decoration">π</div>
-      <div class="section-heading light-heading"><div><span class="section-kicker">THE SECRET FORMULA</span><h2>Enter the <em>Maths Lab</em></h2></div><p>Try the calculations yourself. Change the numbers and watch maths come alive!</p></div>
-      <div class="lab-grid">
-        <div class="lab-card">
-          <div class="lab-card-title"><span class="lab-icon">🎟️</span><div><h3>Ticket Discount Calculator</h3><small>Fractions · Decimals · Percentages</small></div></div>
-          <label for="ticketPrice">Ticket price (₹)</label><input id="ticketPrice" type="number" min="0" value="500">
-          <label for="discount">Discount (%) <strong id="discountValue">10%</strong></label><input id="discount" type="range" min="0" max="90" value="10">
-          <div class="ticket-result"><div><small>YOU SAVE</small><b id="saving">₹50</b></div><div><small>FINAL PRICE</small><b id="finalPrice">₹450</b></div></div>
-          <p class="formula-note">Discount = Price × Discount % ÷ 100</p>
-        </div>
-        <div class="lab-card">
-          <div class="lab-card-title"><span class="lab-icon">🏎️</span><div><h3>Ride Speed Calculator</h3><small>Time · Distance · Speed</small></div></div>
-          <label for="distance">Distance travelled (metres)</label><input id="distance" type="number" min="0" value="120">
-          <label for="time">Time taken (seconds)</label><input id="time" type="number" min="0.1" step="0.1" value="20">
-          <div class="speed-result"><small>AVERAGE SPEED</small><b id="speedResult">6 <span>m/s</span></b></div>
-          <p class="formula-note">Speed = Distance ÷ Time</p>
-        </div>
-        <div class="lab-card">
-          <div class="lab-card-title"><span class="lab-icon">🌱</span><div><h3>Garden Area Explorer</h3><small>Area · Perimeter</small></div></div>
-          <div class="two-inputs"><div><label for="gardenLength">Length (m)</label><input id="gardenLength" type="number" min="0" value="12"></div><div><label for="gardenWidth">Width (m)</label><input id="gardenWidth" type="number" min="0" value="8"></div></div>
-          <div class="garden-results"><div><small>AREA</small><b id="gardenArea">96 m²</b></div><div><small>PERIMETER</small><b id="gardenPerimeter">40 m</b></div></div>
-          <p class="formula-note">Area = l × b &nbsp; | &nbsp; Perimeter = 2 × (l + b)</p>
-        </div>
-        <div class="lab-card circle-card">
-          <div class="lab-card-title"><span class="lab-icon">🎡</span><div><h3>Ferris Wheel Geometry</h3><small>Radius · Diameter · Circumference</small></div></div>
-          <label for="radius">Wheel radius (metres) <strong id="radiusValue">15 m</strong></label><input id="radius" type="range" min="1" max="30" value="15">
-          <div class="circle-visual"><div class="circle-drawing"><span></span></div><div class="circle-stats"><div><small>DIAMETER</small><b id="diameter">30 m</b></div><div><small>CIRCUMFERENCE</small><b id="circumference">94.2 m</b></div><div><small>AREA</small><b id="circleArea">706.5 m²</b></div></div></div>
-          <p class="formula-note">Use π ≈ 3.14 &nbsp; | &nbsp; Area = πr²</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="map-section section" id="map">
-      <div class="section-heading"><div><span class="section-kicker">YOUR ADVENTURE GUIDE</span><h2>Explore our <em>park map</em></h2></div><p>Our imaginary park is 120 m long and 80 m wide. Tap a location on the map to explore it.</p></div>
-      <div class="map-layout">
-        <div class="park-map">
-          <div class="map-top-label">NORTH GARDEN <span>✦ ✦ ✦</span></div>
-          <button class="map-zone zone-ferris" data-zone="ferris"><span class="zone-art">🎡</span><b>FERRIS WHEEL</b><small>Radius: 15 m</small></button>
-          <button class="map-zone zone-coaster" data-zone="coaster"><span class="zone-art">🎢</span><b>ROLLER COASTER</b><small>60 m × 20 m</small></button>
-          <button class="map-zone zone-water" data-zone="water"><span class="zone-art">🛶</span><b>WATER RIDE</b><small>40 m × 10 m</small></button>
-          <button class="map-zone zone-garden" data-zone="garden"><span class="zone-art">🌼</span><b>GARDEN</b><small>12 m × 8 m</small></button>
-          <button class="map-zone zone-fountain" data-zone="fountain"><span class="zone-art">⛲</span><b>FOUNTAIN</b><small>Radius: 10 m</small></button>
-          <button class="map-zone zone-carousel" data-zone="carousel"><span class="zone-art">🎠</span><b>MERRY-GO-ROUND</b><small>Radius: 6 m</small></button>
-          <button class="map-zone zone-food" data-zone="food"><span class="zone-art">🍿</span><b>FOOD STALL</b><small>8 m × 4 m</small></button>
-          <div class="map-path path-horizontal"></div><div class="map-path path-vertical"></div>
-          <div class="map-entrance">✦ THEME PARK ENTRANCE ✦</div>
-          <div class="map-dimension dimension-top">120 metres</div><div class="map-dimension dimension-side">80 metres</div>
-          <div class="map-compass">N<br>↑</div>
-        </div>
-        <aside class="map-info"><span class="info-tag">PARK EXPLORER</span><div class="info-emoji" id="mapEmoji">🎡</div><h3 id="mapTitle">Ferris Wheel</h3><p id="mapDescription">A giant circle that helps us understand radius, diameter and circumference.</p><div class="info-metric"><small>MATHEMATICAL FACT</small><b id="mapMetric">Radius = 15 m</b></div><div class="info-metric"><small>CONCEPT</small><b id="mapConcept">Circle & π</b></div><p class="map-hint">↖ Select another attraction on the map to discover more.</p></aside>
-      </div>
-      <div class="map-footnote"><span>📐 Park dimensions: 120 m × 80 m</span><span>📏 Total park area: 9,600 m²</span><span>🗺️ Illustrative site plan – not to scale</span></div>
-    </section>
-
-    <section class="data-section" id="data">
-      <div class="data-inner">
-        <div class="section-heading"><div><span class="section-kicker">THE VISITORS HAVE SPOKEN</span><h2>Which ride wins the <em>popularity poll?</em></h2></div><p>We asked 100 visitors about their favourite rides. Here is what the survey tells us.</p></div>
-        <div class="data-board">
-          <div class="chart-panel"><div class="chart-title"><div><h3>Favourite Rides</h3><span>Survey of 100 visitors</span></div><span class="chart-badge">100 PEOPLE</span></div>
-            <div class="bar-chart" role="img" aria-label="Bar chart: Water ride 40, Roller coaster 30, Ferris wheel 20, Other rides 10">
-              <div class="y-axis"><span>40</span><span>30</span><span>20</span><span>10</span><span>0</span></div>
-              <div class="chart-bars"><div class="bar-item"><b>40%</b><div class="bar bar-water" style="--bar:100%"></div><span>Water<br>Ride</span></div><div class="bar-item"><b>30%</b><div class="bar bar-coaster" style="--bar:75%"></div><span>Roller<br>Coaster</span></div><div class="bar-item"><b>20%</b><div class="bar bar-ferris" style="--bar:50%"></div><span>Ferris<br>Wheel</span></div><div class="bar-item"><b>10%</b><div class="bar bar-other" style="--bar:25%"></div><span>Other<br>Rides</span></div></div>
-            </div>
-          </div>
-          <div class="insight-panel"><span class="insight-icon">💡</span><h3>What did we learn?</h3><div class="insight-row"><span class="insight-dot blue"></span><p><b>40 visitors</b> love the Water Ride.</p></div><div class="insight-row"><span class="insight-dot orange"></span><p><b>30 visitors</b> choose the Roller Coaster.</p></div><div class="insight-row"><span class="insight-dot green"></span><p><b>20 visitors</b> prefer the Ferris Wheel.</p></div><div class="insight-row"><span class="insight-dot purple"></span><p><b>10 visitors</b> like Other Rides.</p></div><div class="big-finding">The Water Ride is the most popular! <span>🏆</span></div></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="budget-section section" id="budget">
-      <div class="section-heading"><div><span class="section-kicker">BIG IDEAS, SMALL BUDGET</span><h2>Building our park for <em>₹430</em></h2></div><p>We can make a creative 3D model by reusing materials and planning our expenses carefully.</p></div>
-      <div class="budget-layout">
-        <div class="budget-total"><span class="budget-icon">🛠️</span><small>OUR ESTIMATED MODEL BUDGET</small><strong>₹430</strong><span class="budget-caption">A little creativity goes a long way!</span><div class="budget-stamp">GRADE<br>VII</div></div>
-        <div class="budget-list">
-          <div class="budget-line"><span>Cardboard / base sheet</span><div class="budget-track"><i style="width:80%"></i></div><b>₹80</b></div>
-          <div class="budget-line"><span>Coloured / chart paper</span><div class="budget-track"><i style="width:60%"></i></div><b>₹60</b></div>
-          <div class="budget-line"><span>Glue, tape & scissors</span><div class="budget-track"><i style="width:70%"></i></div><b>₹70</b></div>
-          <div class="budget-line"><span>Paints / sketch pens</span><div class="budget-track"><i style="width:100%"></i></div><b>₹100</b></div>
-          <div class="budget-line"><span>Ice-cream sticks & straws</span><div class="budget-track"><i style="width:40%"></i></div><b>₹40</b></div>
-          <div class="budget-line"><span>Decorations & labels</span><div class="budget-track"><i style="width:30%"></i></div><b>₹30</b></div>
-          <div class="budget-line"><span>Miscellaneous</span><div class="budget-track"><i style="width:50%"></i></div><b>₹50</b></div>
-          <div class="budget-note">♻️ Tip: Reuse old boxes, newspapers and leftover craft supplies to reduce the cost. Actual prices may vary.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="team-section" id="team">
-      <div class="team-inner">
-        <div class="section-heading light-heading"><div><span class="section-kicker">THE MINDS BEHIND THE MAGIC</span><h2>Meet our <em>maths crew!</em></h2></div><p>Five learners, one big idea. We planned, calculated, designed and presented together.</p></div>
-        <div class="team-grid">
-          <div class="team-card"><div class="avatar avatar-1">🌟</div><span>TEAM MEMBER 01</span><h3>Navya Dhra</h3><p>Welcome & Introduction</p></div>
-          <div class="team-card"><div class="avatar avatar-2">🎨</div><span>TEAM MEMBER 02</span><h3>Adhyansh Anand</h3><p>Geometry & Shapes</p></div>
-          <div class="team-card"><div class="avatar avatar-3">🧮</div><span>TEAM MEMBER 03</span><h3>Aashman Bhardwaj</h3><p>Measurement & Percentages</p></div>
-          <div class="team-card"><div class="avatar avatar-4">🚀</div><span>TEAM MEMBER 04</span><h3>Adhyan Singh</h3><p>Speed, Data & Ratio</p></div>
-          <div class="team-card"><div class="avatar avatar-5">🌈</div><span>TEAM MEMBER 05</span><h3>Maanya Singh Parihar</h3><p>Model & Conclusion</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="quiz-section section" id="quiz">
-      <div class="quiz-decoration">?</div>
-      <div class="section-heading"><div><span class="section-kicker">READY FOR A CHALLENGE?</span><h2>Take the <em>Maths Park Quiz!</em></h2></div><p>Test what you have learned. Answer all five questions and see your score.</p></div>
-      <div class="quiz-box">
-        <div class="quiz-progress"><span id="quizProgress">QUESTION 1 OF 5</span><div><i id="progressFill"></i></div></div>
-        <div id="quizContent"><div class="quiz-question">A rectangular garden is 12 m long and 8 m wide. What is its area?</div><div class="quiz-options"><button data-answer="0">20 m²</button><button data-answer="1">96 m²</button><button data-answer="2">40 m²</button><button data-answer="3">120 m²</button></div></div>
-        <div class="quiz-feedback" id="quizFeedback" aria-live="polite"></div>
-        <div class="quiz-controls"><span id="quizScore">SCORE: 0</span><button id="nextQuestion" class="btn btn-yellow" disabled>Next question →</button></div>
-      </div>
-    </section>
-
-    <section class="final-cta"><div class="cta-stars">✦　✧　✦</div><span>THE BIG IDEA</span><h2>Every ride has a story.<br><em>Maths helps tell it!</em></h2><p>A theme park is more than entertainment. It is mathematics in action — from the shape of a wheel to the price of a ticket.</p><a class="btn btn-yellow" href="#home">Back to the top ↑</a><div class="cta-wheel">🎡</div></section>
+    </section><section class="home-welcome section"><div class="section-heading"><div><span class="section-kicker">YOUR ADVENTURE STARTS HERE</span><h2>One park. <em>Eight pages of discovery.</em></h2></div><p>Explore each part of our project using the navigation. Every page has its own adventure, activity or mathematical discovery.</p></div><div class="home-link-grid">
+<a class="home-link-card" href="attractions.html"><span>🎢</span><b>Explore Attractions</b><small>Meet all the rides and zones →</small></a>
+<a class="home-link-card" href="maths-lab.html"><span>🧮</span><b>Maths Lab</b><small>Try live calculators →</small></a>
+<a class="home-link-card" href="park-map.html"><span>🗺️</span><b>Park Map</b><small>Discover the site plan →</small></a>
+<a class="home-link-card" href="visitor-data.html"><span>📊</span><b>Visitor Data</b><small>Explore the survey graph →</small></a>
+<a class="home-link-card" href="budget.html"><span>💰</span><b>Project Budget</b><small>See how we planned ₹430 →</small></a>
+<a class="home-link-card" href="team.html"><span>🌟</span><b>Our Team</b><small>Meet the five learners →</small></a>
+<a class="home-link-card" href="quiz.html"><span>🏆</span><b>Maths Quiz</b><small>Test your knowledge →</small></a>
+</div></section>
   </main>
-
-  <footer><a class="footer-brand" href="#home">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
-
-  <div class="modal" id="rideModal" aria-hidden="true"><div class="modal-backdrop" data-close></div><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" data-close aria-label="Close">×</button><div class="modal-emoji" id="modalEmoji">🎡</div><span class="section-kicker" id="modalKicker">MATHS DISCOVERY</span><h2 id="modalTitle">Number World</h2><p id="modalText"></p><div class="modal-formula" id="modalFormula"></div><button class="btn btn-yellow" data-close>Got it! ✦</button></div></div>
+  <footer><a class="footer-brand" href="index.html">🎡 MATHS<span>PARK</span></a><p>GROUP 1 · GRADE VII · MATHEMATICS PROJECT</p><div>Explore <b>•</b> Calculate <b>•</b> Enjoy!</div><small>Made with curiosity, teamwork and a little bit of π.</small></footer>
+  
   <script src="script.js"></script>
 </body>
 </html>
